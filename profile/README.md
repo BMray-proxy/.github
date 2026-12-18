@@ -26,5 +26,6 @@
 
 ---
 
+Разработано @ROikkrl0237 (Килобайт)
 [Сайт](https://bmray.xyz) · [Telegram](https://t.me/BMrayOfficial) · [Связаться](mailto:contact@bmray.xyz)
 
